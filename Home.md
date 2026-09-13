@@ -5,5 +5,6 @@
 -All Bug Reports are Handled on the MCreative Discord in the Help-Chat/Help-Forums  
 [Changelog](https://github.com/SpiDrone/sua-mcreator/wiki/Changelog)  
 [Downloads](https://github.com/SpiDrone/sua-mcreator/wiki/Downloads)  
+## Tutorials
 
 ## Rejected Features (From Requests)
